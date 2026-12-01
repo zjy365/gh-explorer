@@ -10,6 +10,7 @@ export default defineConfig([
     clean: true,
     treeshake: true,
     minify: process.env.NODE_ENV === 'production',
+    noExternal: ['chalk'],
     outExtension({ format }) {
       return { js: format === 'esm' ? '.mjs' : '.cjs' }
     }

@@ -1,5 +1,11 @@
 # gh-explorer
 
+## 1.0.3
+
+### Patch Changes
+
+- 0a87dd0: Fix CLI startup and CommonJS imports on Node.js 18. Include the `github-trending` agent skill in the npm package.
+
 ## 1.0.2
 
 ### Patch Changes
